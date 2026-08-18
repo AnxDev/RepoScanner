@@ -1,0 +1,9 @@
+# Chiavi API
+.env
+
+# Output generati
+output.txt
+
+# Cache Python
+__pycache__/
+*.py[cod]
